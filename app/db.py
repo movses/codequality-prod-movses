@@ -2,7 +2,7 @@ import sqlite3
 
 
 def get_connection():
-    return sqlite3.connect("app.db")
+    return sqlite3.connect("users.db", timeout=5)
 
 
 def find_user(user_id):
