@@ -2,7 +2,7 @@ import sqlite3
 
 
 def get_connection():
-    return sqlite3.connect("orders.db")
+    return sqlite3.connect("orders.db", timeout=5)
 
 
 def find_order(order_id):
